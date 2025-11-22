@@ -1,0 +1,41 @@
+:root{
+      --bg:#0f1115; --panel:#151a23; --accent:#3ad29f; --danger:#ef4444; --text:#e6e9ef; --muted:#9aa3af;
+      --radius:16px; --gap:10px; --fs:36px; --fs-min:18px; --fs-max:40px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100svh; display:grid; place-items:center; background:radial-gradient(40% 60% at 20% 20%, #0b1220, transparent), #0a0f16; color:var(--text);
+      font:16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Arial, sans-serif;
+    }
+    .calc{
+      width: min(92vw, 340px);
+      background:var(--panel); border:1px solid #222b39; border-radius:var(--radius); box-shadow:0 18px 50px rgba(0,0,0,.45);
+      padding:14px; display:grid; gap:14px;
+    }
+    .brand{ display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-weight:600; letter-spacing:.03em }
+    .brand .led{ width:10px; height:10px; border-radius:50%; background:#263146; box-shadow:0 0 8px rgba(0,0,0,.5) inset }
+
+    .display-wrap{
+      background:#0b0f16; border:1px solid #202838; border-radius:12px; padding:10px 12px; height:64px;
+      display:flex; align-items:center; justify-content:flex-end; overflow:hidden;
+    }
+    .display{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-weight:800; letter-spacing:.02em; color:var(--accent);
+      font-size: var(--fs);
+      line-height:1; white-space:nowrap; text-align:right; min-width:0; user-select:none;
+    }
+    .keys{ display:grid; grid-template-columns: repeat(4, 1fr); gap:var(--gap) }
+    button{
+      appearance:none; border:none; border-radius:12px; padding:14px; font-size:18px; font-weight:700; cursor:pointer;
+      background:#111826; color:var(--text); border:1px solid #222b39; transition:transform .05s ease, background .2s ease, border-color .2s ease;
+    }
+    button:hover{ background:#162137 }
+    button:active{ transform:translateY(1px) }
+    .op{ background:#122230 }
+    .op:hover{ background:#142a3e }
+    .danger{ background:#2a1416; color:#ffdada; border-color:#3b1b1f }
+    .danger:hover{ background:#3b1b1f }
+    .equals{ background:linear-gradient(180deg, #2a5d4c, #264f42); color:#eafff6; border-color:#306b58 }
+    .equals:hover{ filter:brightness(1.05) }
+    .span-2{ grid-column: span 2 }

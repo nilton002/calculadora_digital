@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.
+    0">
+  <link rel="stylesheet" href="./styles/styles.css">
+    <title>Calculadora Digital</title>
+</head>
+<body>
+  <main class="calc" aria-label="Calculadora">
+
+    <div class="brand"><span>Calculadora digital</span><span class="led" aria-hidden="true"></span></div>
+    <div class="display-wrap"><div id="display" class="display" aria-live="polite">0</div></div>
+
+    <div class="keys" id="keys">
+      <button class="danger" data-action="clear" aria-label="Limpar tudo">AC</button>
+      <button data-action="invert" aria-label="Trocar sinal">±</button>
+      <button data-action="percent" aria-label="Porcentagem">%</button>
+      <button class="op" data-op="/" aria-label="Dividir">÷</button>
+
+      <button data-num="7">7</button>
+      <button data-num="8">8</button>
+      <button data-num="9">9</button>
+      <button class="op" data-op="*" aria-label="Multiplicar">×</button>
+
+      <button data-num="4">4</button>
+      <button data-num="5">5</button>
+      <button data-num="6">6</button>
+      <button class="op" data-op="-" aria-label="Subtrair">−</button>
+
+      <button data-num="1">1</button>
+      <button data-num="2">2</button>
+      <button data-num="3">3</button>
+      <button class="op" data-op="+" aria-label="Somar">+</button>
+
+      <button class="span-2" data-num="0">0</button>
+      <button data-action="dot">,</button>
+      <button class="equals" data-action="equals" aria-label="Resultado">=</button>
+
+      <button class="span-2 danger" data-action="del" aria-label="Apagar último">X</button>
+      <button class="span-2" data-action="copy" aria-label="Copiar para área de transferência">COPIAR</button>
+    </div>
+
+  </main>
+<script src="scripts/script.js"></script>
+</body>
+</html>
